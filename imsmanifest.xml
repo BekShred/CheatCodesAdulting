@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6OdqqiIUZqQ" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Cheat Codes for Adulting_v1</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Cheat_Codes_for_Adulting_v1_ORG">
+    <organization identifier="Cheat_Codes_for_Adulting_v1_ORG">
+      <title>Cheat Codes for Adulting_v1</title>
+      <item identifier="Cheat_Codes_for_Adulting_v1_SCO" isvisible="true" identifierref="__6OdqqiIUZqQ_RES">
+        <title>Cheat Codes for Adulting_v1</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6OdqqiIUZqQ_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5Y6DoOuP80g.png" />
+      <file href="mobile/6mw4pCj9g63.png" />
+      <file href="mobile/5gunlytqMbA.png" />
+      <file href="mobile/6bIkWgF8die.png" />
+      <file href="mobile/5YyrNg4zGJQ.png" />
+      <file href="mobile/6TXF0RPGLf8.png" />
+      <file href="mobile/5Zj8z3QvDtG.png" />
+      <file href="mobile/6BlMBKp7A1G.png" />
+      <file href="mobile/67w7aEEPAL8.png" />
+      <file href="mobile/5oKrUPUMbrM.png" />
+      <file href="mobile/5oKrUPUMbrM_C40.png" />
+      <file href="mobile/5oKrUPUMbrM_B30.png" />
+      <file href="mobile/5oKrUPUMbrM_B30_C40.png" />
+      <file href="mobile/5f1OZZFYWJF.png" />
+      <file href="mobile/5f1OZZFYWJF_C40.png" />
+      <file href="mobile/5f1OZZFYWJF_B30.png" />
+      <file href="mobile/6RnSqrHIlDX.png" />
+      <file href="mobile/6RnSqrHIlDX_C40.png" />
+      <file href="mobile/6RnSqrHIlDX_B30.png" />
+      <file href="mobile/6RnSqrHIlDX_B30_C40.png" />
+      <file href="mobile/5xBAh3Q76IV.png" />
+      <file href="mobile/5aO39SIRcSi.png" />
+      <file href="mobile/5grHv7f5Qax.png" />
+      <file href="mobile/5cDhIveFCWj.png" />
+      <file href="mobile/67sX59Jg2YY.png" />
+      <file href="mobile/5oKY34sb4Xz.png" />
+      <file href="mobile/5thh8CcxBDZ.png" />
+      <file href="mobile/5WMh76hLYI9.png" />
+      <file href="mobile/603ZvHR6FHP.png" />
+      <file href="mobile/6WRTCRwgOkl.png" />
+      <file href="mobile/6AE15MGkkEP.png" />
+      <file href="mobile/6mw1bb4jVnv.png" />
+      <file href="mobile/5tix4wUeWFR.png" />
+      <file href="mobile/6SchCPv4rvQ.png" />
+      <file href="mobile/6q1jtBunRqH.png" />
+      <file href="mobile/6q9NVu2TZax.png" />
+      <file href="mobile/5bUHLNBVolr.png" />
+      <file href="mobile/5zOkajYimki.png" />
+      <file href="mobile/5e3gJILNlDd.png" />
+      <file href="mobile/64brlk1iqhq.png" />
+      <file href="mobile/5gqRpX0kIdi.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5e3GRn5mrIF.js" />
+      <file href="html5/data/js/5eAnbEDU8B7.js" />
+      <file href="html5/data/js/5o8aiwiun0k.js" />
+      <file href="html5/data/js/5rM18Q4Y5uD.js" />
+      <file href="html5/data/js/5rtIm208GsR.js" />
+      <file href="html5/data/js/5v187Ch728O.js" />
+      <file href="html5/data/js/5VHcggUMtD1.js" />
+      <file href="html5/data/js/5WvP68X8xP9.js" />
+      <file href="html5/data/js/5x53nSLyqkC.js" />
+      <file href="html5/data/js/5xbZwS4oWbf.js" />
+      <file href="html5/data/js/5xfy6DXt0zR.js" />
+      <file href="html5/data/js/5yAkRBUFzsy.js" />
+      <file href="html5/data/js/646gxzKPWCj.js" />
+      <file href="html5/data/js/65fbvszK7Vz.js" />
+      <file href="html5/data/js/66QSbgq9VBf.js" />
+      <file href="html5/data/js/66ur5AsUCLP.js" />
+      <file href="html5/data/js/675hgQFWPcC.js" />
+      <file href="html5/data/js/67gjKpcGDrB.js" />
+      <file href="html5/data/js/67O42r9OuaW.js" />
+      <file href="html5/data/js/68KUcVM7uhK.js" />
+      <file href="html5/data/js/6B7odOekhHr.js" />
+      <file href="html5/data/js/6brdzNiRv0X.js" />
+      <file href="html5/data/js/6c0euTWGrhr.js" />
+      <file href="html5/data/js/6CzBrQfZTcc.js" />
+      <file href="html5/data/js/6dly12JGzt9.js" />
+      <file href="html5/data/js/6FvL94H6Q2Q.js" />
+      <file href="html5/data/js/6gCxuxL5TTI.js" />
+      <file href="html5/data/js/6gTYmaCyaFK.js" />
+      <file href="html5/data/js/6hfXw07G8On.js" />
+      <file href="html5/data/js/6IYUUec7L9N.js" />
+      <file href="html5/data/js/6J89Oav97Ag.js" />
+      <file href="html5/data/js/6kBIhZj9Jwc.js" />
+      <file href="html5/data/js/6kfE040SQwp.js" />
+      <file href="html5/data/js/6kUQ72WDaCH.js" />
+      <file href="html5/data/js/6MhQNApqTsf.js" />
+      <file href="html5/data/js/6MvadjEtllj.js" />
+      <file href="html5/data/js/6nPMFHHJY5b.js" />
+      <file href="html5/data/js/6pG3pkcWqrF.js" />
+      <file href="html5/data/js/6UhLvFatXmM.js" />
+      <file href="html5/data/js/6UxkBdVQfSS.js" />
+      <file href="html5/data/js/6VYROd7CyQs.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
